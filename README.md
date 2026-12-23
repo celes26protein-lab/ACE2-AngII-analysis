@@ -7,9 +7,9 @@ as described in our published paper (see [Citation](#citation)).
 
 This repository is part of a linked series:
 
-1. [ACE2-AngII-structures](https://github.com/https://github.com/celes26protein-lab/ACE2-AngII-structures) — receptor/ligand structures (incl. raw NeuroSnap output)
-2. [ACE2-AngII-smina-docking](https://github.com/https://github.com/celes26protein-lab/ACE2-AngII-smina-docking) — docking runs and results
-3. [ACE2-AngII-GROMACS](https://github.com/https://github.com/celes26protein-lab/ACE2-AngII-GROMACS) — MD simulation
+1. [ACE2-AngII-structures](https://github.com/celes26protein-lab/ACE2-AngII-structures) — receptor/ligand structures 
+2. [ACE2-AngII-smina-docking](https://github.com/celes26protein-lab/ACE2-AngII-smina-docking) — docking runs and results
+3. [ACE2-AngII-GROMACS](https://github.com/celes26protein-lab/ACE2-AngII-GROMACS) — MD simulation
 4. **ACE2-AngII-analysis** (this repository) — trajectory analysis
 
 ## Contents
@@ -25,7 +25,7 @@ results/     # Compiled result figures/PDF
 GROMACS trajectory analysis tools were used to generate `.xvg` output
 (e.g. RMSD, RMSF, hydrogen-bond occupancy, distance between each peptide
 and the catalytic Zn²⁺ ion) from the production MD runs in
-[ACE2-AngII-GROMACS](https://github.com/https://github.com/celes26protein-lab/ACE2-AngII-GROMACS).
+[ACE2-AngII-GROMACS](https://github.com/celes26protein-lab/ACE2-AngII-GROMACS).
 These outputs were further processed and plotted using the Python scripts
 in `scripts/`.
 
