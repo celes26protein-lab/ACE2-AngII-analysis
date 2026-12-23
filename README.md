@@ -29,10 +29,6 @@ and the catalytic Zn²⁺ ion) from the production MD runs in
 These outputs were further processed and plotted using the Python scripts
 in `scripts/`.
 
-<!-- Add a short description of each script and what each result figure shows once the files are added, e.g.:
-- `scripts/plot_rmsd.py` — plots backbone RMSD over the simulation for both complexes
--->
-
 ## Quantitative Results
 
 ### Zn²⁺–Peptide Distance
@@ -91,10 +87,7 @@ F = 1.6266, F-test p = 1.5754e-02
 > 2–4 Å; MD minimum Zn–peptide distance: ~24–27 Å; MD active-site
 > distance: ~17 Å) are on very different scales, most likely because each
 > measures a different reference point (e.g. closest heavy atom to the Zn²⁺
-> ion vs. a peptide center-of-mass/active-site-pocket definition). Worth
-> double-checking that the same definition is used consistently, or
-> stating each definition explicitly, before finalizing the manuscript
-> figures.
+> ion vs. a peptide center-of-mass/active-site-pocket definition).
 
 ## Summary of Findings
 
