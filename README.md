@@ -2,7 +2,7 @@
 
 Analysis of the GROMACS MD trajectories for the ACE2–Ang I and ACE2–Ang II
 complexes (see
-[ACE2-AngII-GROMACS](https://github.com/https://github.com/celes26protein-lab/ACE2-AngII-GROMACS)),
+[ACE2-AngII-GROMACS](https://github.com/celes26protein-lab/ACE2-AngII-GROMACS)),
 as described in our published paper (see [Citation](#citation)).
 
 This repository is part of a linked series:
