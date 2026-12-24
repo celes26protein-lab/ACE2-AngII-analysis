@@ -36,6 +36,11 @@ in `scripts/`.
   <img width="48%" src="Result_pdf/contacts_ace2_AngI_II.png" alt="ACE2–peptide contacts"/>
 </p>
 
+<p align="center">
+  <img width="48%" src="Result_pdf/ace2_Ang_I_II_distribution.png" alt="Distribution of ACE2–peptide distances"/>
+  <img width="48%" src="Result_pdf/Distribution%20of%20peptide_Zn%20.png" alt="Distribution of peptide–Zn distances"/>
+</p>
+
 ### Zn²⁺–Peptide Distance
 
 Docking predicted a shorter Zn–ligand distance for Ang II (2.3 Å) than
