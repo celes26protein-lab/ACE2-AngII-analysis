@@ -31,8 +31,10 @@ in `scripts/`.
 
 ## Quantitative Results
 
-![img width="100%" Zn–peptide distance over time](Result_pdf/Zn_peptide%20distance_time.png)
-![ACE2–peptide contacts](Result_pdf/contacts_ace2_AngI_II.png)
+<p align="center">
+  <img width="48%" src="Result_pdf/Zn_peptide%20distance_time.png" alt="Zn–peptide distance over time"/>
+  <img width="48%" src="Result_pdf/contacts_ace2_AngI_II.png" alt="ACE2–peptide contacts"/>
+</p>
 
 ### Zn²⁺–Peptide Distance
 
